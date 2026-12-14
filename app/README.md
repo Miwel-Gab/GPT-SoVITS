@@ -1,0 +1,1 @@
+Voz Mexicana Móvil: cliente Android que abre el backend FastAPI XTTS-v2 en `/mobile`. Requiere servidor en red privada en puerto 8000.
